@@ -1,3 +1,17 @@
+- name: leenef
+  html_url: "https://github.com/nikeke/leenef"
+  description: "Later experiments with Eliasmith's NEF"
+  language: Python
+  fork: false
+  archived: false
+  pushed_at: "2026-12-22T13:13:46Z"
+- name: nikeke.github.io
+  html_url: "https://github.com/nikeke/nikeke.github.io"
+  description: ""
+  language: Python
+  fork: false
+  archived: false
+  pushed_at: "2026-12-22T03:08:22Z"
 - name: copilot-bwrap
   html_url: "https://github.com/nikeke/copilot-bwrap"
   description: GitHub Copilot CLI inside bubblewrap
@@ -5,20 +19,6 @@
   fork: false
   archived: false
   pushed_at: "2026-12-21T15:09:05Z"
-- name: nikeke.github.io
-  html_url: "https://github.com/nikeke/nikeke.github.io"
-  description: ""
-  language: Python
-  fork: false
-  archived: false
-  pushed_at: "2026-12-21T03:09:41Z"
-- name: leenef
-  html_url: "https://github.com/nikeke/leenef"
-  description: "Later experiments with Eliasmith's NEF"
-  language: Python
-  fork: false
-  archived: false
-  pushed_at: "2026-12-19T21:24:39Z"
 - name: storq
   html_url: "https://github.com/nikeke/storq"
   description: Small term-rewriting programming language implemented in Erlang
