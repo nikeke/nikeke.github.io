@@ -4,14 +4,14 @@
   language: Python
   fork: false
   archived: false
-  pushed_at: "2026-12-29T16:38:04Z"
+  pushed_at: "2026-12-30T19:01:55Z"
 - name: copilot-bwrap
   html_url: "https://github.com/nikeke/copilot-bwrap"
   description: GitHub Copilot CLI inside bubblewrap
   language: Shell
   fork: false
   archived: false
-  pushed_at: "2026-12-21T15:09:05Z"
+  pushed_at: "2026-12-30T18:16:34Z"
 - name: storq
   html_url: "https://github.com/nikeke/storq"
   description: Small term-rewriting programming language implemented in Erlang
